@@ -1,0 +1,249 @@
+/* ===== General Styling ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f5f7;
+    color: #333;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* ===== Header ===== */
+
+header {
+    text-align: center;
+    background: #75475b;
+    color: white;
+    padding: 30px 15px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 15px;
+    color: #f5e9ef;
+}
+
+/* ===== Form ===== */
+
+form,
+.report-section,
+.records-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+h2 {
+    color: #75475b;
+    margin-bottom: 20px;
+    font-size: 22px;
+    border-bottom: 2px solid #f0e2e9;
+    padding-bottom: 10px;
+}
+
+/* ===== Form Grid ===== */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+label {
+    font-weight: 600;
+    font-size: 14px;
+    color: #444;
+}
+
+/* ===== Inputs & Select ===== */
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+    background: #fff;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus {
+    border-color: #bd527c;
+    box-shadow: 0 0 0 3px rgba(189, 82, 124, 0.12);
+}
+
+/* ===== Subject Rows ===== */
+
+#subjectContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.subject-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+/* ===== Buttons ===== */
+
+button {
+    border: none;
+    padding: 12px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.subject-buttons {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+#addSubject {
+    background: #75475b;
+    color: white;
+}
+
+#removeSubject {
+    background: #f1e5eb;
+    color: #75475b;
+}
+
+.generate-btn {
+    width: 100%;
+    background: #bd527c;
+    color: white;
+    font-size: 16px;
+    padding: 14px;
+}
+
+/* ===== Report & Records ===== */
+
+.report-section,
+.records-section {
+    display: none;
+}
+
+.report-section h2,
+.records-section h2 {
+    margin-bottom: 20px;
+}
+
+#reportContainer,
+#recordsContainer {
+    overflow-x: auto;
+}
+
+/* ===== Tables ===== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    min-width: 500px;
+}
+
+th {
+    background: #75475b;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+    background: #fcf7f9;
+}
+
+/* ===== Report Details ===== */
+
+.report-card {
+    background: #fcf8fa;
+    border: 1px solid #f0e2e9;
+    padding: 18px;
+    border-radius: 9px;
+    margin-bottom: 15px;
+}
+
+.report-card h3 {
+    color: #75475b;
+    margin-bottom: 12px;
+}
+
+/* ===== Responsive Design ===== */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    form,
+    .report-section,
+    .records-section {
+        padding: 18px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .subject-row {
+        grid-template-columns: 1fr;
+    }
+
+    .subject-buttons {
+        flex-direction: column;
+    }
+
+    .subject-buttons button {
+        width: 100%;
+    }
+}
